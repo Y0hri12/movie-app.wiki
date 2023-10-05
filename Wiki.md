@@ -7,11 +7,12 @@ feature/<issue番号>
 
 | ブランチ名 | 役割 | 使用例 | 
 | ------ | ------ | ------ |
+| main | 本番リリース用 | main |
 | develop | 開発中のものを置くブランチ | develop |
-| feature | 新しい機能の追加や改善 | feature/feature-name, {feature-name}には追加・変更する機能を具体的に書く |
-| fix | バグや不具合の修正 | bugfix/big-description, {bug-description}には修正するバグの説明 |
-|test | テストやビルドの確認 | test/(version-number),{version-number}にはテストのバージョン番号 | 
-| docs | ドキュメントの追加や更新 | docs/document-description, {document-description}にはドキュメントの目的や説明 |
+| feature | 新しい機能の追加や改善 | feature/<issue番号> 対応するissue番号を書く（#47) |
+| fix | バグや不具合の修正 | fix/<issue番号> 対応するissue番号を書く（#47) |
+|test | テストやビルドの確認 | test/<issue番号> 対応するissue番号を書く（#47) | 
+| docs | ドキュメントの追加や更新 | docs/<issue番号> 対応するissue番号を書く（#47) |
 
 # コミットメッセージのルール
 ## 基本
