@@ -19,7 +19,7 @@ feature/<issue番号>
 ```
 <type>: <subject(日本語)> (#issue番号)
 ```
-例：feat: 〇〇のため、□□を追加(#9)
+例：feat: 〇〇のため、□□を追加 #74
 
 ## type
 | type name | description | 
