@@ -14,3 +14,24 @@ feature/<issue番号>
 | docs | ドキュメントの追加や更新 | docs/document-description, {document-description}にはドキュメントの目的や説明 |
 
 # コミットメッセージのルール
+## 基本
+```
+<type>: <subject(日本語)> (#issue番号)
+```
+例：feat: 〇〇のため、□□を追加(#9)
+
+## type
+| type name | description | 
+| ------ | ------ |
+| add | ちょっとしたファイル・コードの追加  |
+| change | ちょっとしたファイル・コードの変更  |
+| feat | 新しい機能の追加・改善 |
+| fix | バグの修正 |
+| docs | ドキュメントの追加・変更 |
+| remove | ファイルなどの削除 |
+| style | 空白、フォーマットなどスタイル変更 |
+| refactor | 仕様に変更のないコード改善 |
+| test | テスト関連 |
+| chore | その他（カテゴライズ外のもの） |
+## subject
+subjectには変更の理由や目的を**日本語**で書く  
